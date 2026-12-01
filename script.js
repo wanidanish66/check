@@ -1,5 +1,6 @@
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+$('#copyrightYear').textContent = new Date().getFullYear();
 const picker = $('#dayPicker'), today = new Date(); const localDate = d => { const x = new Date(d.getTime() - d.getTimezoneOffset() * 60000); return x.toISOString().slice(0, 10) };
 picker.value = localDate(today);
 function key() { return 'daily-routine-v1-' + picker.value }

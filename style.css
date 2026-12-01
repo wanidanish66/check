@@ -289,11 +289,61 @@ h1 {
     font-size: 18px
 }
 
-.footer {
+.site-footer {
+    margin-top: 38px;
+    padding: 22px 16px 0;
+    border-top: 1px solid var(--line);
     text-align: center;
-    color: #72839c;
-    font-size: 12px;
-    margin-top: 35px
+    color: var(--muted);
+    font-size: 13px
+}
+
+.site-footer p {
+    margin: 0;
+    line-height: 1.6
+}
+
+.site-footer p + p {
+    margin-top: 3px
+}
+
+.site-footer span {
+    color: var(--text);
+    font-weight: 700
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: 15px
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 11px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    color: #c5d3e6;
+    text-decoration: none;
+    transition: background .2s, border-color .2s, color .2s
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+    background: #1b3042;
+    border-color: var(--accent);
+    color: var(--accent);
+    outline: none
+}
+
+.social-links svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor
 }
 
 @media(max-width:650px) {
